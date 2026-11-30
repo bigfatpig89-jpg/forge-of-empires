@@ -123,7 +123,7 @@ To use it, run from the project folder:
 | Add a dashboard | `DASHBOARDS` in `build.py` and `DASH` in `docs/index.html` |
 | A new era appears in the game | `ERAS` in `eras.py`, and `ERA_SHORT` (and `GB_ERAS` if needed) in `build.py` |
 | Low stock limit (100,000) | `LOW_STOCK` in `docs/index.html` |
-| Members red-name minimums (GE 48, GBG 500, QI 500) | `MIN` in `docs/index.html` |
+| Members red-name minimums (en5: GE 64, GBG 750, QI 1000; en19: 1 each, so only 0 is red) | `MINS` in `docs/index.html` (one entry per dashboard; a value is red when it is below the minimum) |
 | Date Trials were introduced | `TRIALS_START` in `build.py` |
 | Date from which missing GE / GBG / QI file warnings are printed for member files (2026-08-01) | `WARN_FROM` in `build.py` (older member files never warn; delete the `if date < WARN_FROM: continue` line to warn for every file, or the whole check to remove the warnings) |
 | Treasury Before / From toggle (en19 only) | `TREASURY_SPLIT` in `build.py` (re-run `python3 build.py`; add a dashboard to the dictionary to give it the toggle too) |

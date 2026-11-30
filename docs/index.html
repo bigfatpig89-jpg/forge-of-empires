@@ -455,7 +455,7 @@ function contributions() {
 }
 
 /* ---------- Members (password protected: the data file is encrypted, the browser decrypts it) ---------- */
-const MIN = {ge:48, gbg:500, qi:500};            // members below these values are shown in red
+const MINS = {en5:{ge:64, gbg:750, qi:1000}, en19:{ge:1, gbg:1, qi:1}};      // per dashboard: members below these values are shown in red
 const unlocked = new WeakMap();                  // decrypted data, kept in memory only until the page is reloaded
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 async function decryptJson(p, password) {
@@ -463,20 +463,21 @@ async function decryptJson(p, password) {
   const key = await crypto.subtle.deriveKey({name:"PBKDF2", salt:b64(p.salt), iterations:p.iter, hash:"SHA-256"}, base, {name:"AES-GCM", length:256}, false, ["decrypt"]);
   return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM", iv:b64(p.iv)}, key, b64(p.data))));
 }
-function membersPage(p) {
-  if (unlocked.has(p)) return showMembers(unlocked.get(p));
+function membersPage(p, dash) {
+  if (unlocked.has(p)) return showMembers(unlocked.get(p), undefined, dash);
   $("view").innerHTML = `<section><h2>Members</h2><p>This section is password protected.</p>
     <div class="fields"><label for="mpw">Password</label><input type="password" id="mpw" autocomplete="off"><button type="button" id="mgo">Unlock</button><span id="mmsg" role="status"></span></div></section>`;
   const go = async () => {
     if (!window.crypto?.subtle) { $("mmsg").textContent = "This needs a secure connection (https or localhost)."; return; }
     $("mmsg").textContent = "Unlocking…";
-    try { const d = await decryptJson(p, $("mpw").value); unlocked.set(p, d); showMembers(d); }
+    try { const d = await decryptJson(p, $("mpw").value); unlocked.set(p, d); showMembers(d, undefined, dash); }
     catch { $("mmsg").textContent = "Incorrect password."; }
   };
   $("mgo").onclick = go; $("mpw").onkeydown = e => { if (e.key === "Enter") go(); };
   $("mpw").focus();
 }
-function showMembers(d, sel) {                   // sel = the chosen week (a member file's date, a Monday); the latest file by default
+function showMembers(d, sel, dash) {                   // sel = the chosen week (a member file's date, a Monday); the latest file by default; dash = en5 or en19 (picks the red-name minimums)
+  const MIN = MINS[dash] || MINS.en5;
   const dates = [...new Set(d.rows.map(r => r.date))].sort(), ld = dates.includes(sel) ? sel : dates.at(-1), pd = dates[dates.indexOf(ld) - 1];   // pd = the file before the chosen one
   const cur = d.rows.filter(r => r.date === ld).sort((a, b) => a.rank - b.rank), prev = Object.fromEntries(d.rows.filter(r => r.date === pd).map(r => [r.id, r]));
   const T = (head, rows, num, cls) => `<div class="tbl-wrap"><table class="tbl"><thead><tr>${head.map((t, i) => `<th${num[i] ? ' class="num"' : ""}>${escHtml(t)}</th>`).join("")}</tr></thead><tbody>${
@@ -490,7 +491,7 @@ function showMembers(d, sel) {                   // sel = the chosen week (a mem
   const from = (k, what) => sr[k] ? `the ${what} of ${sr[k]}${old(k) ? " (the latest earlier one, as there is no file for this week)" : ""}` : "no file (blank)";
   const note = `<p style="margin-top:12px">About the values: Last GE, Last GBG and Last QI are taken from the GE, GBG and QI files, not from the member file, because those files are saved after visiting the completed season rankings. For the file shown here (${ld}): Last GE is from ${from("ge", "week")}, Last GBG from ${from("gbg", "season")} and Last QI from ${from("qi", "season")}. During a season, the last completed season is shown; if a file is missing, the latest earlier one is used. A player the file lists without a score shows 0. A player the file does not list at all shows NEW (for example, they joined after the season began) and is not marked red.</p>`;
   let html = `<section><h2>Week</h2><p>Choose the week (the Monday date of the member file). Every section below shows that week, compared with the file before it.</p>${picker("mweek", "Week")}</section>`
-    + `<section><h2>Members</h2><p>Members with a red name are below the minimum for Last GE (${MIN.ge}), Last GBG (${MIN.gbg}) or Last QI (${MIN.qi}). A blue row is a new member (not in the previous file).</p>${
+    + `<section><h2>Members</h2><p>${MIN.ge || MIN.gbg || MIN.qi ? `Members with a red name are below the minimum for Last GE (${MIN.ge}), Last GBG (${MIN.gbg}) or Last QI (${MIN.qi}).` : "No minimums are set for this guild, so no names are shown in red."} A blue row is a new member (not in the previous file).</p>${
     T(["Rank", "ID", "Name", "Points", "Era", "Last GE", "Last GBG", "Last QI", "Battles Won"], info, [1, 1, 0, 1, 0, 1, 1, 1, 1], cur.map(r => pd && !prev[r.id] ? "newmem" : ""))}${note}</section>`;
   let text = "";
   if (pd) {
@@ -520,7 +521,7 @@ function showMembers(d, sel) {                   // sel = the chosen week (a mem
   } else html += "<section><h2>Membership Changes and Top 10 gainers</h2><p>This is the earliest member file, so there is no previous file to compare with.</p></section>";
   $("view").innerHTML = html;
   const wsel = fill("mweek", [...dates].reverse().map(x => [x, x])); wsel.value = ld;
-  wsel.onchange = () => { showMembers(d, wsel.value); $("mweek").focus(); };
+  wsel.onchange = () => { showMembers(d, wsel.value, dash); $("mweek").focus(); };
   if (pd) $("mcopy").onclick = async () => {
     try { await navigator.clipboard.writeText(text); }
     catch { const t = document.createElement("textarea"); t.value = text; document.body.append(t); t.select(); document.execCommand("copy"); t.remove(); }
@@ -664,7 +665,7 @@ async function route() {
     $("title").textContent = title; document.title = `${title} | ${D.guild} (${a})`;
     if (typeof Plotly === "undefined") { $("status").textContent = "Plotly failed to load. Check that plotly.min.js is next to index.html."; return; }
     $("status").textContent = "Loading…";
-    try { const k = `${a}/${b}`; cache[k] ??= await (await fetch(`data/${k}.json`, {cache:"no-cache"})).json(); $("status").textContent = ""; render(cache[k]); }
+    try { const k = `${a}/${b}`; cache[k] ??= await (await fetch(`data/${k}.json`, {cache:"no-cache"})).json(); $("status").textContent = ""; render(cache[k], a); }
     catch (err) { $("status").textContent = "Something went wrong: " + err.message; }
   } else if (D) { $("title").textContent = document.title = D.tile; $("summary").textContent = "No data yet."; }
   else if (a === "report") { $("title").textContent = document.title = "Guild Expeditions Report Generator"; report(); }
