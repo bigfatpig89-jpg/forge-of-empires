@@ -1,0 +1,111 @@
+﻿eraID;era;good;produceable;instock
+3;Iron Age;Cloth;800;261159
+3;Iron Age;Ebony;800;277431
+3;Iron Age;Jewelry;800;272794
+3;Iron Age;Iron;800;351970
+3;Iron Age;Limestone;800;324695
+4;Early Middle Age;Copper;442;216834
+4;Early Middle Age;Gold;442;206018
+4;Early Middle Age;Granite;442;206198
+4;Early Middle Age;Honey;442;207168
+4;Early Middle Age;Alabaster;442;205445
+5;High Middle Age;Brick;493;237294
+5;High Middle Age;Glass;493;218876
+5;High Middle Age;Dried Herbs;493;227728
+5;High Middle Age;Ropes;493;218891
+5;High Middle Age;Salt;493;219016
+6;Late Middle Age;Basalt;282;278113
+6;Late Middle Age;Brass;282;270200
+6;Late Middle Age;Gunpowder;282;267791
+6;Late Middle Age;Silk;282;263696
+6;Late Middle Age;Talc Powder;282;288520
+7;Colonial Age;Coffee;2565;259230
+7;Colonial Age;Paper;2565;307858
+7;Colonial Age;Porcelain;2565;263909
+7;Colonial Age;Tar;2565;258154
+7;Colonial Age;Wire;2565;239600
+8;Industrial Age;Coke;4779;750890
+8;Industrial Age;Fertilizer;4779;569168
+8;Industrial Age;Rubber;4779;574492
+8;Industrial Age;Textiles;4779;236993
+8;Industrial Age;Whale Oil;4779;680022
+9;Progressive Era;Asbestos;742;596358
+9;Progressive Era;Explosives;742;228789
+9;Progressive Era;Machine Parts;742;542330
+9;Progressive Era;Gasoline;742;400781
+9;Progressive Era;Tinplate;742;313352
+10;Modern Era;Convenience Food;8717;321667
+10;Modern Era;Ferroconcrete;8717;197250
+10;Modern Era;Flavorants;8717;498670
+10;Modern Era;Luxury Materials;8717;424918
+10;Modern Era;Packaging;8717;290774
+11;Postmodern Era;Genome Data;6667;1031848
+11;Postmodern Era;Industrial Filters;6667;1153624
+11;Postmodern Era;Renewable Resources;6667;1088843
+11;Postmodern Era;Semiconductors;6667;1328529
+11;Postmodern Era;Steel;6667;865582
+12;Contemporary Era;Bionics Data;5570;466097
+12;Contemporary Era;Electromagnets;5570;256236
+12;Contemporary Era;Gas;5570;521737
+12;Contemporary Era;Plastics;5570;466378
+12;Contemporary Era;Robots;5570;468969
+13;Tomorrow Era;Nutrition Research;765;436148
+13;Tomorrow Era;Papercrete;765;359199
+13;Tomorrow Era;Preservatives;765;325588
+13;Tomorrow Era;Smart Materials;765;704693
+13;Tomorrow Era;Translucent Concrete;765;461014
+14;Future Era;Algae;7733;1905603
+14;Future Era;Biogeochemical Data;7733;2147740
+14;Future Era;Nanoparticles;7733;2001395
+14;Future Era;Purified Water;7733;2582739
+14;Future Era;Superconductors;7733;2308359
+15;Arctic Future;AI data;3393;1695945
+15;Arctic Future;Bioplastics;3393;1760771
+15;Arctic Future;Nanowire;3393;1270389
+15;Arctic Future;Paper Batteries;3393;1667288
+15;Arctic Future;Transester gas;3393;1657246
+16;Oceanic Future;Artificial Scales;31027;2215067
+16;Oceanic Future;Biolight;31027;2570209
+16;Oceanic Future;Corals;31027;1730159
+16;Oceanic Future;Pearls;31027;1759464
+16;Oceanic Future;Plankton;31027;2501359
+17;Virtual Future;Cryptocash;24714;1751769
+17;Virtual Future;Data Crystals;24714;2055404
+17;Virtual Future;Golden Rice;24714;2311507
+17;Virtual Future;Nanites;24714;1850484
+17;Virtual Future;Tea Silk;24714;1603254
+18;Space Age Mars;BioTech Crops;14566;2216363
+18;Space Age Mars;Fusion Reactors;14566;1765513
+18;Space Age Mars;Lubricants;14566;1274650
+18;Space Age Mars;Mars Microbes;14566;1955836
+18;Space Age Mars;Superalloys;14566;1550164
+19;Space Age Asteroid Belt;Bromine;18371;2275374
+19;Space Age Asteroid Belt;Compound Fluid;18371;2053434
+19;Space Age Asteroid Belt;Nickel;18371;1962345
+19;Space Age Asteroid Belt;Platinum Crystal;18371;1684372
+19;Space Age Asteroid Belt;Processed Material;18371;1991698
+20;Space Age Venus;Glowing Seaweed;13718;2133899
+20;Space Age Venus;Herbal Snack;13718;2862093
+20;Space Age Venus;Microgreen Supplements;13718;2532282
+20;Space Age Venus;Soy Proteins;13718;2171520
+20;Space Age Venus;Sugar Crystals;13718;2545019
+21;Space Age Jupiter Moon;Advanced DNA Data;9094;3905458
+21;Space Age Jupiter Moon;Bio Creatures;9094;3417446
+21;Space Age Jupiter Moon;Enhanced Porifera;9094;3537788
+21;Space Age Jupiter Moon;Red Algae;9094;3544574
+21;Space Age Jupiter Moon;Topological Records;9094;3865133
+22;Space Age Titan;Compressed Matter Capsule;26427;3058451
+22;Space Age Titan;Experimental Data;26427;4096313
+22;Space Age Titan;Isolated Molecules;26427;3979122
+22;Space Age Titan;Liquid Binder;26427;4543770
+22;Space Age Titan;Upcycled Hydrocarbons;26427;3005359
+23;Space Age Space Hub;Dark Energy Batteries;105659;28809095
+23;Space Age Space Hub;Deep Space Data;105659;28524505
+23;Space Age Space Hub;Hypersleep Modules;105659;29410637
+23;Space Age Space Hub;Oxygen Pills;105659;27872002
+23;Space Age Space Hub;Silver Crystals;105659;28886393
+24;Stellar Age Discovery;Glyph Circuits;173802;10174722
+24;Stellar Age Discovery;Metamorphic Alloys;173802;10035538
+24;Stellar Age Discovery;Psionic Conduits;173802;9959962
+24;Stellar Age Discovery;Resonance Cores;173802;9425444
+24;Stellar Age Discovery;Xenocrystals;173802;9933168
