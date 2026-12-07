@@ -1,0 +1,550 @@
+﻿gbname;city_entity_id;member;level;max_level;invested_forge_points;forge_points_for_level_up
+Statue of Zeus;X_BronzeAge_Landmark2;Luke OSG;88;89;0;3667
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Luke OSG;82;83;1;3727
+Castel del Monte;X_LateMiddleAge_Landmark3;Luke OSG;82;83;0;4349
+Observatory;X_AllAge_EasterBonus4;Luke OSG;103;104;0;10548
+Alcatraz;X_ProgressiveEra_Landmark1;Luke OSG;83;84;2905;5282
+The Arc;X_FutureEra_Landmark1;Luke OSG;175;176;1;117329
+Château Frontenac;X_ProgressiveEra_Landmark2;Luke OSG;90;91;10;6213
+Arctic Orangery;X_ArcticFuture_Landmark2;Luke OSG;83;84;10;7066
+A.I. Core;X_SpaceAgeJupiterMoon_Landmark1;Luke OSG;56;56;0;4504
+Saturn VI Gate HYDRA;X_SpaceAgeTitan_Landmark3;Luke OSG;45;45;0;9960
+Cosmic Catalyst;X_SpaceAgeSpaceHub_Landmark2;Luke OSG;22;22;0;16175
+The Arc;X_FutureEra_Landmark1;St. Christopher;180;180;0;124544
+Star Gazer;X_SpaceAgeMars_Landmark1;St. Christopher;44;45;2591;3055
+Statue of Zeus;X_BronzeAge_Landmark2;St. Christopher;50;51;1179;1444
+Observatory;X_AllAge_EasterBonus4;St. Christopher;65;66;2318;2488
+Temple of Relics;X_AllAge_Expedition;St. Christopher;59;59;0;2230
+Château Frontenac;X_ProgressiveEra_Landmark2;St. Christopher;69;70;0;3420
+Arctic Orangery;X_ArcticFuture_Landmark2;St. Christopher;45;45;0;2784
+The Kraken;X_OceanicFuture_Landmark2;St. Christopher;47;48;3022;3056
+Seed Vault;X_ArcticFuture_Landmark3;St. Christopher;46;47;0;2858
+The Blue Galaxy;X_OceanicFuture_Landmark3;St. Christopher;49;50;40;3210
+Space Carrier;X_SpaceAgeAsteroidBelt_Landmark1;St. Christopher;54;55;3530;4030
+The Virgo Project;X_SpaceAgeMars_Landmark2;St. Christopher;39;40;1980;2640
+Himeji Castle;X_VirtualFuture_Landmark2;St. Christopher;36;37;2170;2390
+Saturn VI Gate HYDRA;X_SpaceAgeTitan_Landmark3;St. Christopher;74;74;0;19540
+Stellar Warship;X_SpaceAgeSpaceHub_Landmark1;St. Christopher;58;59;15121;48293
+The Arc;X_FutureEra_Landmark1;Shamuss;154;155;8747;87026
+The Blue Galaxy;X_OceanicFuture_Landmark3;Shamuss;125;125;0;46510
+Statue of Zeus;X_BronzeAge_Landmark2;Shamuss;94;100;0;4165
+Statue of Zeus;X_BronzeAge_Landmark2;RaunchyMoose;78;79;2444;2837
+The Arc;X_FutureEra_Landmark1;RaunchyMoose;184;185;37324;130316
+Château Frontenac;X_ProgressiveEra_Landmark2;RaunchyMoose;149;149;0;79125
+Alcatraz;X_ProgressiveEra_Landmark1;RaunchyMoose;91;92;5468;6346
+Observatory;X_AllAge_EasterBonus4;RaunchyMoose;137;137;0;60596
+Arctic Orangery;X_ArcticFuture_Landmark2;RaunchyMoose;151;152;30012;83306
+The Blue Galaxy;X_OceanicFuture_Landmark3;RaunchyMoose;106;106;0;19454
+The Arc;X_FutureEra_Landmark1;Calinka;139;139;0;65381
+Statue of Zeus;X_BronzeAge_Landmark2;Calinka;10;10;0;461
+St. Mark's Basilica;X_HighMiddleAge_Landmark1;Calinka;10;10;0;587
+Observatory;X_AllAge_EasterBonus4;Calinka;51;51;0;1886
+Château Frontenac;X_ProgressiveEra_Landmark2;Calinka;123;123;0;41269
+Seed Vault;X_ArcticFuture_Landmark3;Calinka;18;18;0;1374
+Temple of Relics;X_AllAge_Expedition;Calinka;140;141;15148;42612
+Space Carrier;X_SpaceAgeAsteroidBelt_Landmark1;Calinka;92;93;20;10173
+A.I. Core;X_SpaceAgeJupiterMoon_Landmark1;Calinka;24;24;0;2070
+Statue of Zeus;X_BronzeAge_Landmark2;Seleukus the Bloody;74;74;0;2505
+Galata Tower;X_EarlyMiddleAge_Landmark3;Seleukus the Bloody;46;46;0;1719
+Lighthouse of Alexandria;X_IronAge_Landmark2;Seleukus the Bloody;59;59;0;1900
+Observatory;X_AllAge_EasterBonus4;Seleukus the Bloody;74;74;0;3190
+Temple of Relics;X_AllAge_Expedition;Seleukus the Bloody;70;70;0;2766
+Château Frontenac;X_ProgressiveEra_Landmark2;Seleukus the Bloody;22;22;0;1162
+St. Mark's Basilica;X_HighMiddleAge_Landmark1;Seleukus the Bloody;17;17;0;776
+Royal Albert Hall;X_IndustrialAge_Landmark1;Seleukus the Bloody;21;21;0;1076
+The Arc;X_FutureEra_Landmark1;Seleukus the Bloody;59;59;0;3340
+Alcatraz;X_ProgressiveEra_Landmark1;Seleukus the Bloody;72;72;0;3819
+Truce Tower;X_TomorrowEra_Landmark2;Seleukus the Bloody;70;70;0;3951
+Terracotta Army;X_VirtualFuture_Landmark1;Seleukus the Bloody;62;62;0;4403
+Seed Vault;X_ArcticFuture_Landmark3;Seleukus the Bloody;62;62;0;4042
+Statue of Zeus;X_BronzeAge_Landmark2;Pillowcase;77;78;0;2754
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Pillowcase;77;77;0;3232
+Temple of Relics;X_AllAge_Expedition;Pillowcase;45;45;0;1628
+Castel del Monte;X_LateMiddleAge_Landmark3;Pillowcase;58;58;0;2363
+The Arc;X_FutureEra_Landmark1;Pillowcase;100;101;124;9104
+Observatory;X_AllAge_EasterBonus4;Pillowcase;74;75;0;3190
+Château Frontenac;X_ProgressiveEra_Landmark2;Pillowcase;57;57;0;2748
+The Blue Galaxy;X_OceanicFuture_Landmark3;Pillowcase;36;36;0;2296
+Oracle of Delphi;X_AllAge_Oracle;chathuradias;13;13;0;602
+Château Frontenac;X_ProgressiveEra_Landmark2;chathuradias;41;42;0;1852
+Galata Tower;X_EarlyMiddleAge_Landmark3;chathuradias;21;25;0;866
+Arctic Orangery;X_ArcticFuture_Landmark2;chathuradias;21;37;0;1512
+The Arc;X_FutureEra_Landmark1;chathuradias;121;122;0;39407
+The Blue Galaxy;X_OceanicFuture_Landmark3;chathuradias;58;65;241;3903
+Statue of Zeus;X_BronzeAge_Landmark2;chathuradias;66;79;0;1988
+Temple of Relics;X_AllAge_Expedition;chathuradias;76;83;659;3402
+The Arc;X_FutureEra_Landmark1;GoosestJoose;181;181;0;125987
+Alcatraz;X_ProgressiveEra_Landmark1;GoosestJoose;100;100;0;7781
+Statue of Zeus;X_BronzeAge_Landmark2;GoosestJoose;89;90;1726;3750
+Château Frontenac;X_ProgressiveEra_Landmark2;GoosestJoose;60;61;2905;2916
+Lighthouse of Alexandria;X_IronAge_Landmark2;weppy7;33;58;340;1008
+The Arc;X_FutureEra_Landmark1;weppy7;166;166;0;104342
+Alcatraz;X_ProgressiveEra_Landmark1;weppy7;106;106;0;16517
+Château Frontenac;X_ProgressiveEra_Landmark2;weppy7;18;32;686;1026
+Statue of Zeus;X_BronzeAge_Landmark2;weppy7;110;111;18871;19669
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;weppy7;104;104;0;11589
+Castel del Monte;X_LateMiddleAge_Landmark3;weppy7;107;108;16666;16860
+Observatory;X_AllAge_EasterBonus4;weppy7;92;100;0;5098
+Statue of Zeus;X_BronzeAge_Landmark2;wooman;71;80;0;2256
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;wooman;71;80;0;2638
+Temple of Relics;X_AllAge_Expedition;wooman;71;85;0;2872
+Lighthouse of Alexandria;X_IronAge_Landmark2;wooman;71;80;0;2454
+Castel del Monte;X_LateMiddleAge_Landmark3;wooman;70;80;0;2993
+Alcatraz;X_ProgressiveEra_Landmark1;wooman;70;85;33;3553
+The Arc;X_FutureEra_Landmark1;wooman;130;131;679;52394
+Observatory;X_AllAge_EasterBonus4;wooman;70;80;22;2766
+Truce Tower;X_TomorrowEra_Landmark2;wooman;76;80;4504;4857
+Château Frontenac;X_ProgressiveEra_Landmark2;wooman;71;80;45;3686
+The Blue Galaxy;X_OceanicFuture_Landmark3;wooman;81;89;30;7006
+Arctic Orangery;X_ArcticFuture_Landmark2;wooman;77;81;1616;5992
+Space Carrier;X_SpaceAgeAsteroidBelt_Landmark1;wooman;17;17;0;1552
+Oracle of Delphi;X_AllAge_Oracle;Player;14;14;0;635
+Statue of Zeus;X_BronzeAge_Landmark2;Player;87;100;3583;3584
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Player;72;74;2736;2737
+The Arc;X_FutureEra_Landmark1;Player;114;115;3913;29306
+Lighthouse of Alexandria;X_IronAge_Landmark2;Player;19;19;0;700
+Observatory;X_AllAge_EasterBonus4;Player;78;79;826;3614
+Château Frontenac;X_ProgressiveEra_Landmark2;Player;36;37;50;1638
+The Blue Galaxy;X_OceanicFuture_Landmark3;Player;42;43;1752;2671
+Statue of Zeus;X_BronzeAge_Landmark2;Rogue Maverick 021;82;100;1540;3169
+Observatory;X_AllAge_EasterBonus4;Rogue Maverick 021;84;100;1210;4250
+Galata Tower;X_EarlyMiddleAge_Landmark3;Rogue Maverick 021;52;105;1469;1941
+The Arc;X_FutureEra_Landmark1;Rogue Maverick 021;117;117;0;33635
+The Arc;X_FutureEra_Landmark1;slynder;80;80;0;5706
+The Blue Galaxy;X_OceanicFuture_Landmark3;slynder;52;52;0;3441
+Château Frontenac;X_ProgressiveEra_Landmark2;slynder;134;134;0;57285
+Statue of Zeus;X_BronzeAge_Landmark2;slynder;140;140;0;64249
+Temple of Relics;X_AllAge_Expedition;slynder;150;150;0;51732
+Alcatraz;X_ProgressiveEra_Landmark1;zaxxxs;92;92;0;6479
+Truce Tower;X_TomorrowEra_Landmark2;zaxxxs;100;102;0;8747
+The Arc;X_FutureEra_Landmark1;zaxxxs;119;120;23274;36521
+Observatory;X_AllAge_EasterBonus4;zaxxxs;95;95;0;5416
+Temple of Relics;X_AllAge_Expedition;zaxxxs;97;99;0;5628
+The Kraken;X_OceanicFuture_Landmark2;zaxxxs;82;82;0;7194
+Space Carrier;X_SpaceAgeAsteroidBelt_Landmark1;zaxxxs;92;92;0;10173
+Château Frontenac;X_ProgressiveEra_Landmark2;zaxxxs;84;84;0;5415
+Oracle of Delphi;X_AllAge_Oracle;Dunadan;10;10;0;503
+Tower of Babel;X_BronzeAge_Landmark1;Dunadan;21;21;0;692
+Lighthouse of Alexandria;X_IronAge_Landmark2;Dunadan;18;18;0;678
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Dunadan;21;21;0;820
+Royal Albert Hall;X_IndustrialAge_Landmark1;Dunadan;17;17;0;944
+Capitol;X_IndustrialAge_Landmark2;Dunadan;17;17;0;944
+Alcatraz;X_ProgressiveEra_Landmark1;Dunadan;20;20;0;1094
+Galata Tower;X_EarlyMiddleAge_Landmark3;Dunadan;19;19;0;800
+St. Mark's Basilica;X_HighMiddleAge_Landmark1;Dunadan;17;17;0;776
+Frauenkirche of Dresden;X_ColonialAge_Landmark1;Dunadan;19;19;0;950
+The Arc;X_FutureEra_Landmark1;Dunadan;18;18;0;1200
+Saint Basil's Cathedral;X_LateMiddleAge_Landmark1;Dunadan;18;18;0;861
+The Habitat;X_PostModernEra_Landmark2;Dunadan;12;13;63;868
+Statue of Zeus;X_BronzeAge_Landmark2;johnnylaw7;66;66;0;1988
+Tower of Babel;X_BronzeAge_Landmark1;johnnylaw7;23;23;0;734
+Temple of Relics;X_AllAge_Expedition;johnnylaw7;32;32;0;1181
+Lighthouse of Alexandria;X_IronAge_Landmark2;johnnylaw7;26;30;407;854
+Alcatraz;X_ProgressiveEra_Landmark1;johnnylaw7;27;27;0;1332
+Castel del Monte;X_LateMiddleAge_Landmark3;johnnylaw7;53;53;0;2128
+Observatory;X_AllAge_EasterBonus4;johnnylaw7;36;36;0;1289
+The Arc;X_FutureEra_Landmark1;johnnylaw7;94;95;748;7890
+Galata Tower;X_EarlyMiddleAge_Landmark3;johnnylaw7;23;24;222;932
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;johnnylaw7;43;46;1193;1426
+Château Frontenac;X_ProgressiveEra_Landmark2;johnnylaw7;31;32;238;1468
+Truce Tower;X_TomorrowEra_Landmark2;johnnylaw7;23;23;0;1346
+Saint Basil's Cathedral;X_LateMiddleAge_Landmark1;johnnylaw7;26;26;0;1093
+Château Frontenac;X_ProgressiveEra_Landmark2;tan vedra;109;109;0;20885
+The Arc;X_FutureEra_Landmark1;tan vedra;104;105;1950;14876
+Seed Vault;X_ArcticFuture_Landmark3;tan vedra;141;141;0;69016
+The Blue Galaxy;X_OceanicFuture_Landmark3;tan vedra;107;109;18500;20878
+Space Carrier;X_SpaceAgeAsteroidBelt_Landmark1;tan vedra;73;74;5411;6164
+Temple of Relics;X_AllAge_Expedition;tan vedra;107;108;11140;12516
+Alcatraz;X_ProgressiveEra_Landmark1;Sawitanto;70;77;999;3553
+The Arc;X_FutureEra_Landmark1;Sawitanto;70;85;2542;4146
+Observatory;X_AllAge_EasterBonus4;Sawitanto;70;71;0;2766
+Galata Tower;X_EarlyMiddleAge_Landmark3;Sawitanto;70;76;0;2682
+Seed Vault;X_ArcticFuture_Landmark3;Sawitanto;69;70;0;4560
+Truce Tower;X_TomorrowEra_Landmark2;Sawitanto;70;72;0;3951
+Château Frontenac;X_ProgressiveEra_Landmark2;Sawitanto;70;97;0;3553
+Saint Basil's Cathedral;X_LateMiddleAge_Landmark1;Sawitanto;70;74;265;2993
+Arctic Orangery;X_ArcticFuture_Landmark2;Sawitanto;69;70;1;4560
+The Blue Galaxy;X_OceanicFuture_Landmark3;Sawitanto;69;73;61;4750
+Castel del Monte;X_LateMiddleAge_Landmark3;Sawitanto;86;100;1333;4801
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Sawitanto;95;100;1466;5014
+The Kraken;X_OceanicFuture_Landmark2;Sawitanto;69;73;645;4750
+Himeji Castle;X_VirtualFuture_Landmark2;Sawitanto;69;71;44;4970
+The Virgo Project;X_SpaceAgeMars_Landmark2;Sawitanto;69;70;1661;5130
+Space Carrier;X_SpaceAgeAsteroidBelt_Landmark1;Sawitanto;96;100;0;11017
+Statue of Zeus;X_BronzeAge_Landmark2;Sawitanto;101;102;633;6295
+Temple of Relics;X_AllAge_Expedition;Sawitanto;69;70;170;2660
+Terracotta Army;X_VirtualFuture_Landmark1;Sawitanto;75;94;2265;6140
+Oracle of Delphi;X_AllAge_Oracle;ArthurSchopenhauer;10;10;0;503
+Statue of Zeus;X_BronzeAge_Landmark2;ArthurSchopenhauer;44;44;0;1240
+Tower of Babel;X_BronzeAge_Landmark1;ArthurSchopenhauer;26;26;0;797
+Observatory;X_AllAge_EasterBonus4;ArthurSchopenhauer;22;23;230;911
+Lighthouse of Alexandria;X_IronAge_Landmark2;ArthurSchopenhauer;22;23;0;766
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;ArthurSchopenhauer;22;23;844;845
+The Arc;X_FutureEra_Landmark1;ArthurSchopenhauer;61;61;0;3470
+Temple of Relics;X_AllAge_Expedition;ArthurSchopenhauer;17;18;500;776
+Castel del Monte;X_LateMiddleAge_Landmark3;ArthurSchopenhauer;17;18;216;832
+Lighthouse of Alexandria;X_IronAge_Landmark2;solothemith;86;99;0;3759
+Lotus Temple;X_ContemporaryEra_Landmark1;solothemith;46;57;1698;2253
+Himeji Castle;X_VirtualFuture_Landmark2;solothemith;32;33;0;2190
+Space Needle;X_ModernEra_Landmark1;solothemith;41;63;0;1958
+Oracle of Delphi;X_AllAge_Oracle;solothemith;15;15;0;668
+Château Frontenac;X_ProgressiveEra_Landmark2;solothemith;102;102;0;10693
+Temple of Relics;X_AllAge_Expedition;solothemith;35;35;0;1262
+Observatory;X_AllAge_EasterBonus4;solothemith;32;32;0;1181
+Galata Tower;X_EarlyMiddleAge_Landmark3;solothemith;62;75;0;2311
+The Blue Galaxy;X_OceanicFuture_Landmark3;solothemith;54;57;3362;3595
+The Arc;X_FutureEra_Landmark1;magray;91;95;4124;7422
+Château Frontenac;X_ProgressiveEra_Landmark2;magray;113;114;26400;26709
+Temple of Relics;X_AllAge_Expedition;magray;18;18;0;803
+Oracle of Delphi;X_AllAge_Oracle;Pax-Romana;10;10;0;503
+Tower of Babel;X_BronzeAge_Landmark1;Pax-Romana;48;48;0;1376
+Lighthouse of Alexandria;X_IronAge_Landmark2;Pax-Romana;45;45;0;1368
+Galata Tower;X_EarlyMiddleAge_Landmark3;Pax-Romana;46;46;0;1719
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Pax-Romana;44;44;0;1465
+Hagia Sophia;X_EarlyMiddleAge_Landmark1;Pax-Romana;38;75;0;1245
+St. Mark's Basilica;X_HighMiddleAge_Landmark1;Pax-Romana;44;44;0;1585
+Castel del Monte;X_LateMiddleAge_Landmark3;Pax-Romana;75;76;0;3558
+Château Frontenac;X_ProgressiveEra_Landmark2;Pax-Romana;66;67;0;3252
+Cape Canaveral;X_PostModernEra_Landmark1;Pax-Romana;43;57;1726;2076
+Innovation Tower;X_ContemporaryEra_Landmark2;Pax-Romana;45;45;0;2194
+The Arc;X_FutureEra_Landmark1;Pax-Romana;46;46;0;2495
+Arctic Orangery;X_ArcticFuture_Landmark2;Pax-Romana;54;55;0;3450
+The Blue Galaxy;X_OceanicFuture_Landmark3;Pax-Romana;34;34;0;2200
+The Kraken;X_OceanicFuture_Landmark2;Pax-Romana;26;26;0;1816
+Statue of Zeus;X_BronzeAge_Landmark2;Pax-Romana;69;69;0;2090
+Alcatraz;X_ProgressiveEra_Landmark1;Pax-Romana;49;49;0;2300
+Alcatraz;X_ProgressiveEra_Landmark1;Bob Fossil;40;41;998;1796
+Oracle of Delphi;X_AllAge_Oracle;Bob Fossil;11;11;0;536
+Statue of Zeus;X_BronzeAge_Landmark2;Bob Fossil;46;46;0;1308
+Observatory;X_AllAge_EasterBonus4;Bob Fossil;44;45;1545;1585
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Bob Fossil;33;35;107;1120
+The Arc;X_FutureEra_Landmark1;Bob Fossil;113;113;0;27863
+Temple of Relics;X_AllAge_Expedition;Bob Fossil;42;43;1463;1499
+Château Frontenac;X_ProgressiveEra_Landmark2;Bob Fossil;55;57;2569;2636
+Seed Vault;X_ArcticFuture_Landmark3;Bob Fossil;87;87;0;7782
+Statue of Zeus;X_BronzeAge_Landmark2;adamray68;14;14;0;545
+The Arc;X_FutureEra_Landmark1;adamray68;90;91;10;7266
+Château Frontenac;X_ProgressiveEra_Landmark2;adamray68;181;182;50685;125717
+Temple of Relics;X_AllAge_Expedition;adamray68;100;100;0;6132
+Seed Vault;X_ArcticFuture_Landmark3;adamray68;105;106;0;17572
+Observatory;X_AllAge_EasterBonus4;adamray68;74;75;1375;3190
+A.I. Core;X_SpaceAgeJupiterMoon_Landmark1;adamray68;64;64;0;5240
+Himeji Castle;X_VirtualFuture_Landmark2;adamray68;58;58;0;4079
+Space Carrier;X_SpaceAgeAsteroidBelt_Landmark1;adamray68;48;48;0;3514
+The Arc;X_FutureEra_Landmark1;npl123;61;70;831;3470
+Château Frontenac;X_ProgressiveEra_Landmark2;npl123;82;100;4752;5149
+Oracle of Delphi;X_AllAge_Oracle;npl123;9;10;113;470
+Seed Vault;X_ArcticFuture_Landmark3;npl123;82;100;0;6887
+The Blue Galaxy;X_OceanicFuture_Landmark3;npl123;16;48;0;1336
+Temple of Relics;X_AllAge_Expedition;npl123;21;79;293;884
+Observatory;X_AllAge_EasterBonus4;Cyril the Hunter 879;89;93;1529;4780
+The Arc;X_FutureEra_Landmark1;Cyril the Hunter 879;128;128;0;49508
+Castel del Monte;X_LateMiddleAge_Landmark3;Cyril the Hunter 879;101;101;0;8052
+Statue of Zeus;X_BronzeAge_Landmark2;Cyril the Hunter 879;79;100;0;2920
+Temple of Relics;X_AllAge_Expedition;Cyril the Hunter 879;72;106;1052;2978
+Observatory;X_AllAge_EasterBonus4;SirGims;126;127;946;44404
+The Arc;X_FutureEra_Landmark1;SirGims;117;118;1172;33635
+Statue of Zeus;X_BronzeAge_Landmark2;SirGims;100;100;0;4809
+Terracotta Army;X_VirtualFuture_Landmark1;SirGims;28;28;0;1990
+The Arc;X_FutureEra_Landmark1;akisz;110;111;10538;23534
+Château Frontenac;X_ProgressiveEra_Landmark2;akisz;106;107;7160;16517
+The Blue Galaxy;X_OceanicFuture_Landmark3;akisz;99;100;9201;10390
+Castel del Monte;X_LateMiddleAge_Landmark3;akisz;75;76;500;3558
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;akisz;75;81;500;3034
+Statue of Zeus;X_BronzeAge_Landmark2;akisz;100;100;0;4809
+Temple of Relics;X_AllAge_Expedition;akisz;91;94;2760;4992
+Space Carrier;X_SpaceAgeAsteroidBelt_Landmark1;RocaBlanca;41;41;0;2912
+Statue of Zeus;X_BronzeAge_Landmark2;RocaBlanca;14;14;0;545
+Royal Albert Hall;X_IndustrialAge_Landmark1;RocaBlanca;14;14;0;845
+Deal Castle;X_ColonialAge_Landmark2;RocaBlanca;15;15;0;826
+Observatory;X_AllAge_EasterBonus4;RocaBlanca;13;13;0;668
+The Blue Galaxy;X_OceanicFuture_Landmark3;RocaBlanca;80;96;4898;6818
+The Kraken;X_OceanicFuture_Landmark2;RocaBlanca;40;42;529;2517
+Terracotta Army;X_VirtualFuture_Landmark1;RocaBlanca;31;33;112;2140
+The Virgo Project;X_SpaceAgeMars_Landmark2;RocaBlanca;20;20;0;1652
+Flying Island;X_SpaceAgeVenus_Landmark1;RocaBlanca;13;13;0;1384
+The Arc;X_FutureEra_Landmark1;RocaBlanca;10;16;817;880
+Lighthouse of Alexandria;X_IronAge_Landmark2;spikeblockbite;42;43;70;1254
+Galata Tower;X_EarlyMiddleAge_Landmark3;spikeblockbite;34;34;0;1295
+Truce Tower;X_TomorrowEra_Landmark2;spikeblockbite;25;25;0;1424
+The Arc;X_FutureEra_Landmark1;spikeblockbite;56;56;0;3145
+Château Frontenac;X_ProgressiveEra_Landmark2;spikeblockbite;51;51;0;2412
+Seed Vault;X_ArcticFuture_Landmark3;spikeblockbite;25;26;337;1696
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;spikeblockbite;44;44;0;1465
+St. Mark's Basilica;X_HighMiddleAge_Landmark1;spikeblockbite;22;22;0;911
+The Blue Galaxy;X_OceanicFuture_Landmark3;spikeblockbite;37;37;0;2344
+Gaea Statue;X_ArcticFuture_Landmark1;spikeblockbite;11;11;0;1052
+The Habitat;X_PostModernEra_Landmark2;spikeblockbite;11;11;0;832
+Himeji Castle;X_VirtualFuture_Landmark2;spikeblockbite;22;22;0;1690
+Innovation Tower;X_ContemporaryEra_Landmark2;spikeblockbite;11;12;0;832
+Alcatraz;X_ProgressiveEra_Landmark1;spikeblockbite;4;10;0;360
+Temple of Relics;X_AllAge_Expedition;spikeblockbite;44;79;0;1585
+Castel del Monte;X_LateMiddleAge_Landmark3;Simoncelly86;42;42;0;1611
+Observatory;X_AllAge_EasterBonus4;Simoncelly86;41;45;0;1456
+The Kraken;X_OceanicFuture_Landmark2;Simoncelly86;12;12;0;1144
+The Arc;X_FutureEra_Landmark1;Simoncelly86;104;105;32;14876
+Arctic Orangery;X_ArcticFuture_Landmark2;Simoncelly86;64;65;0;4190
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Simoncelly86;25;26;0;920
+St. Mark's Basilica;X_HighMiddleAge_Landmark1;Simoncelly86;12;12;0;641
+The Blue Galaxy;X_OceanicFuture_Landmark3;Simoncelly86;24;30;889;1720
+Château Frontenac;X_ProgressiveEra_Landmark2;Simoncelly86;37;37;0;1672
+Statue of Zeus;X_BronzeAge_Landmark2;Simoncelly86;80;100;2891;3003
+Alcatraz;X_ProgressiveEra_Landmark1;Simoncelly86;29;30;0;1400
+The Arc;X_FutureEra_Landmark1;Scovei;101;102;1040;10547
+Observatory;X_AllAge_EasterBonus4;Scovei;40;42;50;1413
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Scovei;60;81;0;2089
+Alcatraz;X_ProgressiveEra_Landmark1;Scovei;47;48;0;2188
+Galata Tower;X_EarlyMiddleAge_Landmark3;Scovei;41;44;1239;1534
+Castel del Monte;X_LateMiddleAge_Landmark3;Scovei;73;98;2692;3332
+Lighthouse of Alexandria;X_IronAge_Landmark2;Scovei;41;41;0;1216
+Saint Basil's Cathedral;X_LateMiddleAge_Landmark1;Scovei;41;41;0;1564
+Château Frontenac;X_ProgressiveEra_Landmark2;Scovei;96;100;3660;7011
+Cape Canaveral;X_PostModernEra_Landmark1;Scovei;19;19;0;1120
+Truce Tower;X_TomorrowEra_Landmark2;Scovei;22;23;445;1307
+Arctic Orangery;X_ArcticFuture_Landmark2;Scovei;37;37;0;2248
+The Blue Galaxy;X_OceanicFuture_Landmark3;Scovei;45;50;2822;2902
+The Kraken;X_OceanicFuture_Landmark2;Scovei;10;10;0;1048
+Statue of Zeus;X_BronzeAge_Landmark2;Scovei;71;100;308;2256
+Temple of Relics;X_AllAge_Expedition;Scovei;80;109;0;3826
+Observatory;X_AllAge_EasterBonus4;Tomsk the older;89;89;0;4780
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Tomsk the older;95;96;2339;5014
+Galata Tower;X_EarlyMiddleAge_Landmark3;Tomsk the older;39;39;0;1460
+The Arc;X_FutureEra_Landmark1;Tomsk the older;111;111;0;24977
+Seed Vault;X_ArcticFuture_Landmark3;Tomsk the older;37;37;0;2248
+Deal Castle;X_ColonialAge_Landmark2;Tomsk the older;22;22;0;1043
+Statue of Zeus;X_BronzeAge_Landmark2;Tomsk the older;105;105;0;12239
+Temple of Relics;X_AllAge_Expedition;Tomsk the older;40;40;0;1413
+Oracle of Delphi;X_AllAge_Oracle;ShadowSt;10;10;0;503
+Château Frontenac;X_ProgressiveEra_Landmark2;ShadowSt;1;10;75;144
+Royal Albert Hall;X_IndustrialAge_Landmark1;ShadowSt;3;10;50;272
+Temple of Relics;X_AllAge_Expedition;ShadowSt;10;10;0;587
+The Arc;X_FutureEra_Landmark1;Abazee the Resourceful;135;136;0;59609
+Observatory;X_AllAge_EasterBonus4;Abazee the Resourceful;60;60;0;2273
+Statue of Zeus;X_BronzeAge_Landmark2;Abazee the Resourceful;76;77;1049;2671
+Castel del Monte;X_LateMiddleAge_Landmark3;Abazee the Resourceful;100;101;0;6584
+Alcatraz;X_ProgressiveEra_Landmark1;Abazee the Resourceful;67;68;0;3308
+Tower of Babel;X_BronzeAge_Landmark1;Abazee the Resourceful;34;34;0;965
+Château Frontenac;X_ProgressiveEra_Landmark2;Abazee the Resourceful;75;76;1677;4218
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Abazee the Resourceful;41;42;0;1348
+Temple of Relics;X_AllAge_Expedition;Abazee the Resourceful;10;10;0;587
+Statue of Zeus;X_BronzeAge_Landmark2;Binzishere;28;28;0;839
+The Arc;X_FutureEra_Landmark1;Binzishere;82;82;0;6018
+Observatory;X_AllAge_EasterBonus4;Binzishere;21;21;0;884
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Binzishere;34;35;0;1145
+Temple of Relics;X_AllAge_Expedition;Binzishere;21;21;0;884
+Château Frontenac;X_ProgressiveEra_Landmark2;Binzishere;29;29;0;1400
+Castel del Monte;X_LateMiddleAge_Landmark3;Binzishere;30;31;0;1209
+Saint Basil's Cathedral;X_LateMiddleAge_Landmark1;Binzishere;16;16;0;803
+Galata Tower;X_EarlyMiddleAge_Landmark3;Binzishere;15;16;0;668
+Alcatraz;X_ProgressiveEra_Landmark1;Binzishere;22;23;0;1162
+Statue of Zeus;X_BronzeAge_Landmark2;DukeOfTexas;87;100;375;3584
+Observatory;X_AllAge_EasterBonus4;DukeOfTexas;100;100;0;6132
+Temple of Relics;X_AllAge_Expedition;DukeOfTexas;71;95;0;2872
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;DukeOfTexas;71;100;1;2638
+Lighthouse of Alexandria;X_IronAge_Landmark2;DukeOfTexas;28;42;0;898
+The Arc;X_FutureEra_Landmark1;DukeOfTexas;115;116;6690;30749
+Oracle of Delphi;X_AllAge_Oracle;Shinigami;10;10;0;503
+Statue of Zeus;X_BronzeAge_Landmark2;Shinigami;13;13;0;524
+Temple of Relics;X_AllAge_Expedition;Shinigami;22;22;0;911
+Oracle of Delphi;X_AllAge_Oracle;Emperor MAUA;19;19;0;800
+Observatory;X_AllAge_EasterBonus4;Emperor MAUA;27;27;0;1046
+Saint Basil's Cathedral;X_LateMiddleAge_Landmark1;Emperor MAUA;12;12;0;687
+Galata Tower;X_EarlyMiddleAge_Landmark3;Emperor MAUA;14;14;0;635
+Oracle of Delphi;X_AllAge_Oracle;YasoAmin;13;13;0;602
+Temple of Relics;X_AllAge_Expedition;YasoAmin;11;11;0;614
+Statue of Zeus;X_BronzeAge_Landmark2;YasoAmin;26;26;0;797
+Lighthouse of Alexandria;X_IronAge_Landmark2;YasoAmin;18;18;0;678
+Tower of Babel;X_BronzeAge_Landmark1;YasoAmin;17;17;0;608
+The Arc;X_FutureEra_Landmark1;YasoAmin;21;21;0;1320
+The Blue Galaxy;X_OceanicFuture_Landmark3;YasoAmin;12;12;0;1144
+Notre Dame;X_HighMiddleAge_Landmark3;YasoAmin;15;15;0;722
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;YasoAmin;16;16;0;695
+Galata Tower;X_EarlyMiddleAge_Landmark3;YasoAmin;14;14;0;635
+Château Frontenac;X_ProgressiveEra_Landmark2;YasoAmin;17;17;0;992
+Capitol;X_IndustrialAge_Landmark2;YasoAmin;13;13;0;812
+Truce Tower;X_TomorrowEra_Landmark2;YasoAmin;12;12;0;917
+Innovation Tower;X_ContemporaryEra_Landmark2;YasoAmin;9;13;200;760
+Statue of Zeus;X_BronzeAge_Landmark2;Flovas;71;71;0;2256
+Temple of Relics;X_AllAge_Expedition;Flovas;90;90;0;4886
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Flovas;18;18;0;745
+Lighthouse of Alexandria;X_IronAge_Landmark2;Tommytwoparrots;15;15;0;612
+Oracle of Delphi;X_AllAge_Oracle;Tommytwoparrots;10;10;0;503
+Statue of Zeus;X_BronzeAge_Landmark2;Tommytwoparrots;35;35;0;986
+Tower of Babel;X_BronzeAge_Landmark1;Tommytwoparrots;12;12;0;503
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Tommytwoparrots;15;15;0;670
+Castel del Monte;X_LateMiddleAge_Landmark3;Tommytwoparrots;16;16;0;803
+Observatory;X_AllAge_EasterBonus4;Tommytwoparrots;13;13;0;668
+Saint Basil's Cathedral;X_LateMiddleAge_Landmark1;Tommytwoparrots;11;11;0;658
+Château Frontenac;X_ProgressiveEra_Landmark2;Tommytwoparrots;11;11;0;788
+Alcatraz;X_ProgressiveEra_Landmark1;Tommytwoparrots;14;14;0;890
+Royal Albert Hall;X_IndustrialAge_Landmark1;BuddyKane;19;19;0;1010
+Innovation Tower;X_ContemporaryEra_Landmark2;BuddyKane;26;26;0;1372
+The Habitat;X_PostModernEra_Landmark2;BuddyKane;27;28;100;1408
+The Arc;X_FutureEra_Landmark1;BuddyKane;76;100;3471;5082
+Statue of Zeus;X_BronzeAge_Landmark2;BuddyKane;25;26;70;776
+Lighthouse of Alexandria;X_IronAge_Landmark2;BuddyKane;23;29;147;788
+Oracle of Delphi;X_AllAge_Oracle;Pyrrhos the Spider 1116;12;13;0;569
+Lighthouse of Alexandria;X_IronAge_Landmark2;Pyrrhos the Spider 1116;20;29;0;722
+Statue of Zeus;X_BronzeAge_Landmark2;Pyrrhos the Spider 1116;43;53;41;1206
+St. Mark's Basilica;X_HighMiddleAge_Landmark1;Pyrrhos the Spider 1116;17;19;50;776
+Alcatraz;X_ProgressiveEra_Landmark1;Pyrrhos the Spider 1116;24;32;0;1230
+Château Frontenac;X_ProgressiveEra_Landmark2;Pyrrhos the Spider 1116;25;67;291;1264
+The Arc;X_FutureEra_Landmark1;Pyrrhos the Spider 1116;100;100;0;9104
+The Blue Galaxy;X_OceanicFuture_Landmark3;Pyrrhos the Spider 1116;50;54;3149;3287
+Arctic Orangery;X_ArcticFuture_Landmark2;Pyrrhos the Spider 1116;15;20;0;1236
+Temple of Relics;X_AllAge_Expedition;Pyrrhos the Spider 1116;27;31;10;1046
+Himeji Castle;X_VirtualFuture_Landmark2;Pyrrhos the Spider 1116;13;13;0;1240
+Rain Forest Project;X_FutureEra_Landmark2;Pyrrhos the Spider 1116;13;13;0;1000
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;VN number 1;24;46;622;895
+Château Frontenac;X_ProgressiveEra_Landmark2;VN number 1;83;100;3613;5282
+The Arc;X_FutureEra_Landmark1;VN number 1;100;100;0;9104
+Alcatraz;X_ProgressiveEra_Landmark1;VN number 1;40;43;1139;1796
+Himeji Castle;X_VirtualFuture_Landmark2;VN number 1;13;13;0;1240
+Castel del Monte;X_LateMiddleAge_Landmark3;VN number 1;24;36;748;1035
+Observatory;X_AllAge_EasterBonus4;VN number 1;18;41;554;803
+The Blue Galaxy;X_OceanicFuture_Landmark3;VN number 1;31;42;1403;2056
+Arctic Orangery;X_ArcticFuture_Landmark2;VN number 1;32;46;0;2018
+Statue of Zeus;X_BronzeAge_Landmark2;VN number 1;35;65;0;986
+Temple of Relics;X_AllAge_Expedition;VN number 1;52;52;0;1929
+Oracle of Delphi;X_AllAge_Oracle;davie-uk2;12;12;0;569
+Tower of Babel;X_BronzeAge_Landmark1;davie-uk2;11;12;360;482
+Observatory;X_AllAge_EasterBonus4;davie-uk2;11;11;0;614
+Lighthouse of Alexandria;X_IronAge_Landmark2;davie-uk2;8;10;1;432
+Colosseum;X_IronAge_Landmark1;davie-uk2;4;10;110;240
+Galata Tower;X_EarlyMiddleAge_Landmark3;davie-uk2;9;10;200;470
+Statue of Zeus;X_BronzeAge_Landmark2;davie-uk2;10;12;395;461
+Statue of Zeus;X_BronzeAge_Landmark2;Edgars93;11;11;0;482
+The Arc;X_FutureEra_Landmark1;Edgars93;85;88;2882;6486
+Alcatraz;X_ProgressiveEra_Landmark1;Edgars93;15;53;0;924
+Château Frontenac;X_ProgressiveEra_Landmark2;Edgars93;106;106;0;16517
+The Blue Galaxy;X_OceanicFuture_Landmark3;Edgars93;82;82;0;7194
+Tower of Babel;X_BronzeAge_Landmark1;Srki96;10;10;0;461
+Lighthouse of Alexandria;X_IronAge_Landmark2;Srki96;10;10;0;502
+Statue of Zeus;X_BronzeAge_Landmark2;Srki96;11;11;0;482
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Srki96;10;10;0;545
+The Arc;X_FutureEra_Landmark1;shirali;157;158;41730;91355
+Statue of Zeus;X_BronzeAge_Landmark2;shirali;100;100;0;4809
+Temple of Relics;X_AllAge_Expedition;shirali;107;108;12515;12516
+Château Frontenac;X_ProgressiveEra_Landmark2;shirali;100;100;0;7781
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;shirali;100;100;0;5681
+Castel del Monte;X_LateMiddleAge_Landmark3;shirali;100;100;0;6584
+The Blue Galaxy;X_OceanicFuture_Landmark3;shirali;100;100;0;10910
+Himeji Castle;X_VirtualFuture_Landmark2;shirali;100;100;0;11361
+Observatory;X_AllAge_EasterBonus4;shirali;100;100;0;6132
+Space Carrier;X_SpaceAgeAsteroidBelt_Landmark1;shirali;100;100;0;12233
+Cape Canaveral;X_PostModernEra_Landmark1;shirali;100;100;0;8264
+Arctic Orangery;X_ArcticFuture_Landmark2;shirali;100;100;0;10427
+Seed Vault;X_ArcticFuture_Landmark3;shirali;100;100;0;10427
+A.I. Core;X_SpaceAgeJupiterMoon_Landmark1;shirali;100;100;0;13073
+Oracle of Delphi;X_AllAge_Oracle;littletony;8;10;73;423
+Statue of Zeus;X_BronzeAge_Landmark2;littletony;8;10;140;396
+Oracle of Delphi;X_AllAge_Oracle;AtilaLT;10;10;0;503
+Château Frontenac;X_ProgressiveEra_Landmark2;AtilaLT;21;22;966;1128
+Observatory;X_AllAge_EasterBonus4;AtilaLT;25;26;867;992
+Statue of Zeus;X_BronzeAge_Landmark2;AtilaLT;32;32;0;923
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;AtilaLT;28;28;0;995
+Temple of Relics;X_AllAge_Expedition;AtilaLT;20;20;0;857
+The Arc;X_FutureEra_Landmark1;AtilaLT;40;41;2065;2105
+Castel del Monte;X_LateMiddleAge_Landmark3;AtilaLT;10;10;0;629
+Oracle of Delphi;X_AllAge_Oracle;Euroc;10;10;0;503
+Tower of Babel;X_BronzeAge_Landmark1;Euroc;10;10;0;461
+Statue of Zeus;X_BronzeAge_Landmark2;Euroc;10;10;0;461
+Oracle of Delphi;X_AllAge_Oracle;Aedesia the Sly 1700;9;10;0;470
+Statue of Zeus;X_BronzeAge_Landmark2;Aedesia the Sly 1700;8;10;0;396
+Lighthouse of Alexandria;X_IronAge_Landmark2;Senga;63;64;0;2052
+Observatory;X_AllAge_EasterBonus4;Senga;110;110;0;20852
+Château Frontenac;X_ProgressiveEra_Landmark2;Senga;71;73;0;3686
+Galata Tower;X_EarlyMiddleAge_Landmark3;Senga;34;35;10;1295
+Castel del Monte;X_LateMiddleAge_Landmark3;Senga;108;108;0;18328
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Senga;110;110;0;20451
+Saint Basil's Cathedral;X_LateMiddleAge_Landmark1;Senga;77;78;2570;3784
+Space Carrier;X_SpaceAgeAsteroidBelt_Landmark1;Senga;101;101;0;13644
+Statue of Zeus;X_BronzeAge_Landmark2;Senga;116;116;0;28585
+The Arc;X_FutureEra_Landmark1;Senga;142;143;17840;69710
+Terracotta Army;X_VirtualFuture_Landmark1;Senga;124;124;0;45441
+Statue of Zeus;X_BronzeAge_Landmark2;Arion1325;25;25;0;776
+The Arc;X_FutureEra_Landmark1;Arion1325;50;50;0;2755
+Temple of Relics;X_AllAge_Expedition;Arion1325;12;12;0;641
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Arion1325;23;23;0;870
+Observatory;X_AllAge_EasterBonus4;Arion1325;19;19;0;830
+Château Frontenac;X_ProgressiveEra_Landmark2;Arion1325;46;46;0;2132
+Alcatraz;X_ProgressiveEra_Landmark1;Arion1325;10;10;0;754
+Oracle of Delphi;X_AllAge_Oracle;shiv302;12;12;0;569
+Galata Tower;X_EarlyMiddleAge_Landmark3;shiv302;10;12;0;503
+Tower of Babel;X_BronzeAge_Landmark1;shiv302;9;10;43;440
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Moaddib1304;17;17;0;720
+Observatory;X_AllAge_EasterBonus4;Moaddib1304;15;17;496;722
+Statue of Zeus;X_BronzeAge_Landmark2;Moaddib1304;15;17;207;566
+Temple of Relics;X_AllAge_Expedition;Moaddib1304;14;15;0;695
+Castel del Monte;X_LateMiddleAge_Landmark3;Moaddib1304;13;13;0;716
+Observatory;X_AllAge_EasterBonus4;atkrank;6;10;142;392
+Statue of Zeus;X_BronzeAge_Landmark2;zaffira;30;31;845;881
+The Arc;X_FutureEra_Landmark1;zaffira;55;57;2605;3080
+The Blue Galaxy;X_OceanicFuture_Landmark3;zaffira;23;23;0;1672
+Temple of Relics;X_AllAge_Expedition;zaffira;15;15;0;722
+Seed Vault;X_ArcticFuture_Landmark3;zaffira;15;15;0;1236
+Château Frontenac;X_ProgressiveEra_Landmark2;zaffira;16;17;0;958
+Statue of Zeus;X_BronzeAge_Landmark2;Witcherking;20;20;0;671
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Witcherking;15;16;40;670
+The Arc;X_FutureEra_Landmark1;Witcherking;15;17;0;1080
+The Blue Galaxy;X_OceanicFuture_Landmark3;Witcherking;10;10;0;1048
+Temple of Relics;X_AllAge_Expedition;Witcherking;7;11;414;448
+Observatory;X_AllAge_EasterBonus4;Witcherking;13;13;0;668
+Hagia Sophia;X_EarlyMiddleAge_Landmark1;Witcherking;2;10;0;156
+Statue of Zeus;X_BronzeAge_Landmark2;Augurs;39;39;0;1070
+The Arc;X_FutureEra_Landmark1;Augurs;105;106;7954;16319
+Observatory;X_AllAge_EasterBonus4;Augurs;66;68;1936;2531
+Castel del Monte;X_LateMiddleAge_Landmark3;Augurs;58;59;906;2363
+Temple of Relics;X_AllAge_Expedition;Augurs;12;12;0;641
+Alcatraz;X_ProgressiveEra_Landmark1;Augurs;32;33;0;1502
+Château Frontenac;X_ProgressiveEra_Landmark2;Augurs;83;84;2184;5282
+Statue of Zeus;X_BronzeAge_Landmark2;Oldboldfool;19;19;0;650
+Galata Tower;X_EarlyMiddleAge_Landmark3;Oldboldfool;11;11;0;536
+Temple of Relics;X_AllAge_Expedition;Oldboldfool;12;12;0;641
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Oldboldfool;16;16;0;695
+The Arc;X_FutureEra_Landmark1;Oldboldfool;48;48;0;2625
+Observatory;X_AllAge_EasterBonus4;Oldboldfool;11;11;0;614
+Castel del Monte;X_LateMiddleAge_Landmark3;Oldboldfool;15;15;0;774
+Saint Basil's Cathedral;X_LateMiddleAge_Landmark1;Oldboldfool;10;10;0;629
+Château Frontenac;X_ProgressiveEra_Landmark2;Oldboldfool;10;10;0;754
+Notre Dame;X_HighMiddleAge_Landmark3;Oldboldfool;10;10;0;587
+Atomium;X_ModernEra_Landmark2;Oldboldfool;10;10;0;796
+Colosseum;X_IronAge_Landmark1;Oldboldfool;11;11;0;524
+Hagia Sophia;X_EarlyMiddleAge_Landmark1;Oldboldfool;12;12;0;595
+Temple of Relics;X_AllAge_Expedition;VladimirVazov;24;24;0;965
+Galata Tower;X_EarlyMiddleAge_Landmark3;Pyrrhos 52;28;29;235;1097
+Observatory;X_AllAge_EasterBonus4;Pyrrhos 52;16;16;0;749
+The Arc;X_FutureEra_Landmark1;Pyrrhos 52;65;66;2619;3730
+Arctic Orangery;X_ArcticFuture_Landmark2;Pyrrhos 52;16;16;0;1282
+Oracle of Delphi;X_AllAge_Oracle;David SLM;10;10;0;503
+Tower of Babel;X_BronzeAge_Landmark1;David SLM;10;10;0;461
+Statue of Zeus;X_BronzeAge_Landmark2;David SLM;10;10;0;461
+Temple of Relics;X_AllAge_Expedition;David SLM;10;10;0;587
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;Perseus the Bloody 1107;13;16;585;620
+Observatory;X_AllAge_EasterBonus4;Perseus the Bloody 1107;10;11;497;587
+The Arc;X_FutureEra_Landmark1;Perseus the Bloody 1107;10;11;200;880
+Castel del Monte;X_LateMiddleAge_Landmark3;Perseus the Bloody 1107;5;11;180;360
+Alcatraz;X_ProgressiveEra_Landmark1;Perseus the Bloody 1107;10;10;0;754
+Statue of Zeus;X_BronzeAge_Landmark2;Perseus the Bloody 1107;16;21;507;587
+Temple of Relics;X_AllAge_Expedition;Perseus the Bloody 1107;14;17;691;695
+Oracle of Delphi;X_AllAge_Oracle;lord musashi;10;10;0;503
+Tower of Babel;X_BronzeAge_Landmark1;lord musashi;10;10;0;461
+Cathedral of Aachen;X_EarlyMiddleAge_Landmark2;lord musashi;10;10;0;545
+Colosseum;X_IronAge_Landmark1;lord musashi;10;10;0;502
+Lighthouse of Alexandria;X_IronAge_Landmark2;lord musashi;7;10;290;384
+Observatory;X_AllAge_EasterBonus4;lord musashi;2;10;0;168
+Statue of Zeus;X_BronzeAge_Landmark2;lord musashi;11;11;0;482
+Oracle of Delphi;X_AllAge_Oracle;Joby53;4;10;36;235
+Statue of Zeus;X_BronzeAge_Landmark2;Joby53;4;10;80;220
+Statue of Zeus;X_BronzeAge_Landmark2;Nullzero;21;21;0;692
+The Arc;X_FutureEra_Landmark1;Nullzero;117;118;6059;33635
+Château Frontenac;X_ProgressiveEra_Landmark2;Nullzero;123;124;9639;41269
+Temple of Relics;X_AllAge_Expedition;Nullzero;43;43;0;1542
+The Blue Galaxy;X_OceanicFuture_Landmark3;Nullzero;91;95;3185;8886
+Seed Vault;X_ArcticFuture_Landmark3;Nullzero;44;44;0;2710
+Oracle of Delphi;X_AllAge_Oracle;Hananold;10;10;0;503
+Statue of Zeus;X_BronzeAge_Landmark2;Hananold;10;10;0;461
+Oracle of Delphi;X_AllAge_Oracle;Brakus;6;10;0;329
+Statue of Zeus;X_BronzeAge_Landmark2;Brakus;4;10;1;220
+Temple of Relics;X_AllAge_Expedition;Brakus;3;11;0;224
+Oracle of Delphi;X_AllAge_Oracle;LASTONE81;6;10;25;329
