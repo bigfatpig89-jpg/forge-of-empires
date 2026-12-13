@@ -48,6 +48,16 @@
   .evrow { display:flex; flex-wrap:wrap; gap:8px 28px; align-items:flex-start; }
   .evtbl { flex:0 1 auto; max-width:100%; }
   .evchart { flex:1 1 380px; min-width:0; }
+  .gscards { display:flex; flex-wrap:wrap; gap:12px; }
+  .gscard { flex:1 1 130px; padding:12px 16px; border-radius:8px; border:1px solid #d5dbe3; background:#f1f5f9; }
+  .gscard .gslab { font-weight:600; }
+  .gscard .gsnum { font-family:Fraunces, Georgia, serif; font-size:28px; font-weight:600; line-height:1.2; }
+  .gscard.gs-c, .stpill.st-consistent, .namegrid.ng-c { background:#dcfce7; border-color:#86efac; color:#166534; }
+  .gscard.gs-w, .stpill.st-watch { background:#fef3c7; border-color:#fcd34d; color:#92400e; }
+  .gscard.gs-o, .stpill.st-offender, .namegrid.ng-o { background:#fee2e2; border-color:#fca5a5; color:#991b1b; }
+  .gscard.gs-n, .stpill.st-new { background:#dbeafe; border-color:#93c5fd; color:#1e40af; }
+  .stpill { display:inline-block; padding:1px 10px; border-radius:999px; border:1px solid; font-weight:600; white-space:nowrap; }
+  .namegrid { display:grid; grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); gap:6px 16px; padding:12px 16px; border-radius:8px; border:1px solid; }
   .tbl td.tc { font-weight:700; }
   .tbl.gbld th.num { white-space:normal; min-width:48px; font-size:12px; line-height:1.25; vertical-align:bottom; padding:6px 8px; }
   .tbl.gbld td.num { padding:6px 8px; }
@@ -483,16 +493,28 @@ function showMembers(d, sel, dash) {                   // sel = the chosen week 
   const T = (head, rows, num, cls) => `<div class="tbl-wrap"><table class="tbl"><thead><tr>${head.map((t, i) => `<th${num[i] ? ' class="num"' : ""}>${escHtml(t)}</th>`).join("")}</tr></thead><tbody>${
     rows.map((r, n) => `<tr${cls && cls[n] ? ` class="${cls[n]}"` : ""}>${r.map((c, i) => `<td${num[i] ? ' class="num"' : ""}>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
   const bad = (v, m) => typeof v === "number" && v < m, cell = (v, red) => v == null ? "" : red ? `<span class="bad">${v}</span>` : escHtml(String(v));     // "NEW" (not listed in that file) is never red
+  // Reds: how many times Last GE, Last GBG or Last QI was below its minimum in the 3-week window (the chosen file and any member files up to 14 days before it)
+  const win = new Set(dates.filter(x => x <= ld && (new Date(ld) - new Date(x)) / 864e5 <= 14)), reds = {};
+  d.rows.forEach(r => { if (win.has(r.date)) reds[r.id] = (reds[r.id] || 0) + [bad(r.ge, MIN.ge), bad(r.gbg, MIN.gbg), bad(r.qi, MIN.qi)].filter(Boolean).length; });
+  const rec = v => typeof v === "number";                       // a GE / GBG / QI record is a number ("NEW" = not listed, blank = no file)
+  const status = r => !(rec(r.ge) || rec(r.gbg) || rec(r.qi)) ? "New" : !reds[r.id] ? "Consistent" : reds[r.id] <= 2 ? "Watch" : "Offender";
+  const stat = Object.fromEntries(cur.map(r => [r.id, status(r)])), count = k => cur.filter(r => stat[r.id] === k).length;
   const info = cur.map(r => { const g = bad(r.ge, MIN.ge), b = bad(r.gbg, MIN.gbg), q = bad(r.qi, MIN.qi);
     return [r.rank, r.id, g || b || q ? `<span class="bad">${escHtml(r.name)}</span>` : escHtml(r.name), fmt.format(r.points), escHtml(r.era ?? ""),
-            cell(r.ge, g), cell(r.gbg, b), cell(r.qi, q), fmt.format(r.wb ?? 0)]; });
+            cell(r.ge, g), cell(r.gbg, b), cell(r.qi, q), fmt.format(r.wb ?? 0), reds[r.id] || 0, `<span class="stpill st-${stat[r.id].toLowerCase()}">${stat[r.id]}</span>`]; });
   $("summary").textContent = `Member data from ${ld}` + (pd ? `, compared with ${pd}.` : ".");
   const sr = d.src?.[ld] || {}, old = k => sr[k] && (new Date(ld) - new Date(sr[k])) / 864e5 > (k === "ge" ? 0 : 14);     // older than expected: there was no file for this week
   const from = (k, what) => sr[k] ? `the ${what} of ${sr[k]}${old(k) ? " (the latest earlier one, as there is no file for this week)" : ""}` : "no file (blank)";
   const note = `<p style="margin-top:12px">About the values: Last GE, Last GBG and Last QI are taken from the GE, GBG and QI files, not from the member file, because those files are saved after visiting the completed season rankings. For the file shown here (${ld}): Last GE is from ${from("ge", "week")}, Last GBG from ${from("gbg", "season")} and Last QI from ${from("qi", "season")}. During a season, the last completed season is shown; if a file is missing, the latest earlier one is used. A player the file lists without a score shows 0. A player the file does not list at all shows NEW (for example, they joined after the season began) and is not marked red.</p>`;
   let html = `<section><h2>Week</h2><p>Choose the week (the Monday date of the member file). Every section below shows that week, compared with the file before it.</p>${picker("mweek", "Week")}</section>`
+    + `<section><h2>Guild Status</h2><div class="gscards"><div class="gscard"><div class="gslab">Members</div><div class="gsnum">${cur.length}</div></div><div class="gscard gs-c"><div class="gslab">Consistent</div><div class="gsnum">${count("Consistent")}</div></div><div class="gscard gs-w"><div class="gslab">Watch</div><div class="gsnum">${count("Watch")}</div></div><div class="gscard gs-o"><div class="gslab">Offenders</div><div class="gsnum">${count("Offender")}</div></div><div class="gscard gs-n"><div class="gslab">New</div><div class="gsnum">${count("New")}</div></div></div>
+    <p style="margin-top:12px">Reds is the number of times a member's Last GE, Last GBG or Last QI was below its minimum in the 3-week window: the chosen file and any member files up to 14 days before it (${[...win].sort().join(", ")}). Status: 0 reds is Consistent, 1 to 2 is Watch, 3 or more is Offender. New means the member has no GE, GBG or QI record yet; a member with a GE record but no GBG or QI record yet follows the number of reds. Last GBG and Last QI carry over for up to two weekly files, so one poor season can count in two weeks.</p></section>`
     + `<section><h2>Members</h2><p>${MIN.ge || MIN.gbg || MIN.qi ? `Members with a red name are below the minimum for Last GE (${MIN.ge}), Last GBG (${MIN.gbg}) or Last QI (${MIN.qi}).` : "No minimums are set for this guild, so no names are shown in red."} A blue row is a new member (not in the previous file).</p>${
-    T(["Rank", "ID", "Name", "Points", "Era", "Last GE", "Last GBG", "Last QI", "Battles Won"], info, [1, 1, 0, 1, 0, 1, 1, 1, 1], cur.map(r => pd && !prev[r.id] ? "newmem" : ""))}${note}</section>`;
+    T(["Rank", "ID", "Name", "Points", "Era", "Last GE", "Last GBG", "Last QI", "Battles Won", "Reds", "Status"], info, [1, 1, 0, 1, 0, 1, 1, 1, 1, 1, 0], cur.map(r => pd && !prev[r.id] ? "newmem" : ""))}${note}</section>`
+    + `<section><h2>Consistent Members</h2><p>Members with 0 reds in the 3-week window (${count("Consistent")}).</p>${
+      count("Consistent") ? `<div class="namegrid ng-c">${cur.filter(r => stat[r.id] === "Consistent").map(r => `<span>${escHtml(r.name)}</span>`).join("")}</div>` : "<p>None.</p>"}</section>`
+    + `<section><h2>Offenders</h2><p>Members with 3 or more reds in the 3-week window (${count("Offender")}), most reds first, with the number of reds in brackets.</p>${
+      count("Offender") ? `<div class="namegrid ng-o">${cur.filter(r => stat[r.id] === "Offender").sort((a, b) => reds[b.id] - reds[a.id] || a.rank - b.rank).map(r => `<span>${escHtml(r.name)} (${reds[r.id]})</span>`).join("")}</div>` : "<p>None.</p>"}</section>`;
   let text = "";
   if (pd) {
     const both = cur.filter(r => prev[r.id]).map(r => ({name:r.name, p1:r.points, p0:prev[r.id].points, b1:r.wb ?? 0, b0:prev[r.id].wb ?? 0}));
